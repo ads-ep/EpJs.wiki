@@ -1,5 +1,3 @@
-# Online Enhanced Presentment Developer Integration Instructions
-
 This guide is a generic overview of the installation instructions for the Enhanced Presentment feature set. You will be provided with more detailed instructions and unique code snippets for your website.
 
 To set up the JavaScript Library on your site, copy and paste the JavaScript configuration snippet shown below just before the closing  `</body>` tag of your site’s templates.
