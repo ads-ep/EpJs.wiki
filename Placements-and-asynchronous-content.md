@@ -9,13 +9,13 @@ EpJs.generatePlacements();
 ```
 
 ## Asynchronously updated placements
-Placements are generally rendered once after page load. If the placement attributes change without a page reload, `EpJs.generatePlacements();` will need to be called. E.g. If a product price changes based on an asynchronous quantity selection, `EpJs.generatePlacements();` should be used to re-render the placement.
+Placements are generally rendered once after page load. If the placement attributes change without a page reload, `EpJs.generatePlacements();` will need to be called. E.g. If a product price changes based on an asynchronous product option selection, `EpJs.generatePlacements();` should be used to re-render the placement.
 
 Example:
 ```html
 <div data-ep-placement="49989304-445d-4002-95db-f94z99885447"
        data-amount-type="product"
-       data-amount="65703"
+       data-amount="6500"
        data-location="product"
        data-product-category="shoes"
        data-brand="nike"
@@ -24,9 +24,15 @@ Example:
 ```
 
 ```ts
-// Update price of product asynchronously 
-document.querySelector('[data-ep-placement="49989304-445d-4002-95db-f94z99885447"]').dataset.amount = '14900';
+// Update price of product asynchronously to $149.00 (set in cents)
+document.querySelector('[data-ep-placement="49989304-445d-4002-95db-f94z99885447"]')
+    .dataset.amount = '14900';
 
 // Re-render all placements on page
 EpJs.generatePlacements();
+
+/*
+* - Updated placement price is sent to the generate placements service.
+* - Placement content for updated price is returned and rendered on DOM
+*/
 ```
