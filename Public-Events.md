@@ -81,9 +81,14 @@ EpJs.on('FMC:RECEIVE_APPLICATION_RESULT', function(applicationResult){
 ```js
 EpJs.on('event:*', function(){
     console.log(this.event);
-  });
+});
+// Output:
+// event:ready
+// event:placements-generated
 
 EpJs.on('FMC:*', function(data){
-  console.log(this.event, data);
+  console.log(this.event, data); 
+// Output:
+// FMC:VIEW_PAGE {pageName: "prescreen/offer"}
 });
 ```
