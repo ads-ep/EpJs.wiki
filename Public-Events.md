@@ -51,3 +51,39 @@ enum ApplicationResultType {
   Error = 'ERROR',
 }
 ```
+
+
+# Examples
+## Listen to specific events
+```js
+EpJs.on('FMC:RECEIVE_APPLICATION_RESULT', function(applicationResult){
+  // Handle Application Result
+  switch(applicationResult.result){
+    case 'APPROVED':
+      // Handle approved case
+      break;
+
+    case 'PENDING':
+      // Handle pending case
+      break;
+
+    case 'ACCOUNT_EXISTS':
+      // Handle account exists case
+      break;
+
+    case 'ERROR':
+      // Handle error case
+      break;
+  }
+});
+```
+## Listen to events using wildcard
+```js
+EpJs.on('event:*', function(){
+    console.log(this.event);
+  });
+
+EpJs.on('FMC:*', function(data){
+  console.log(this.event, data);
+});
+```
