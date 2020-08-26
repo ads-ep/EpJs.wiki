@@ -9,7 +9,7 @@ To set up the JavaScript Library on your site, copy and paste the JavaScript con
 * can be called before it is finished loading
 */
 
-window.EpJs=window.EpJs||{snippetVersion:"1.0.1"},EpJs.init||(EpJs.f=function(n){return function(){var s=[n].concat(Array.prototype.slice.call(arguments));(EpJs.q=EpJs.q||[]).push(s)}},["on","submitRTPS"].forEach(function(n){EpJs[n]=EpJs.f(n)}));
+  window.EpJs=window.EpJs||{snippetVersion:"1.0.2"},EpJs.init||(EpJs.on=function(){var s=["on"].concat(Array.prototype.slice.call(arguments));(EpJs.q=EpJs.q||[]).push(s)},EpJs.submitRTPS=function(){var s=["submitRTPS"].concat(Array.prototype.slice.call(arguments));(EpJs.q=EpJs.q||[]).push(s)},EpJs.generatePlacements=function(){});
 
 </script>
 
