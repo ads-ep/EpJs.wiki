@@ -17,6 +17,8 @@
 | FMC:OFFER_RESPONSE |`OfferResponseType`| `"NOT_ME"` ||
 | FMC:OFFER_RESPONSE |`OfferResponseType`| `"ABANDONED"` ||
 | FMC:OFFER_RESPONSE |`OfferResponseType`| `"PRESCREEN_NO"` ||
+| EPJS:CLOSE_OVERLAY |`{dismissTarget?: HTMLDivElement}`| `{}` ||
+| EPJS:SHOW_OVERLAY |`{}`| `{}` ||
 | event:ready || ||
 | event:placements-generated || ||
 
