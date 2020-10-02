@@ -227,9 +227,16 @@ export interface RTPSAddress{
 ```
 
 ## Batch Prescreen
-This section is relevant if you’re using batch prescreen through EP.
+This section is relevant if you’re using batch prescreen through EP. Batch prescreen is triggered from the same method as real time prescreen. `EpJs.submitRtps()` Whether the customer enters the batch prescreen or realtime prescreen flow is determined by a combination of url query params, arguments pass into the method and validity of the prescreen ID. 
 
-### Batch prescreen via email (hosted acceptance)
+Batch prescreen uses the same application decision events as real time prescreen and the Apply and Buy (Instant Credit) flow. 
+
+### Batch prescreen via email (Brand hosted acceptance)
+1. A batch prescreen acceptance URL needs to be determined by the Brand and configured with the batch system by ADS. 
+- This URL is where the customer will land after accepting their offer via email. 
+- This URL should also include information about the credit program in case the offer has expired. 
+
+2. When the predefined acceptance URL is loaded, the Brand should call `EpJs.submitRtps()`. Passing in the customer info on file is optional. E.g. `EpJs.submitRtps(primaryApplicant)` See [[RTPS Data Model](#RTPS-Data-Model)
 
 ### Batch prescreen via email (ADS hosted acceptance)
 
