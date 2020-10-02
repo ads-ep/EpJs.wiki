@@ -240,6 +240,7 @@ Batch prescreen uses the same application decision events as real time prescreen
 - The prescreen ID and attribution data will automatically be pulled from the URL. 
 - Any information passed into the method directly will override values pulled from the query params
 - Passing in the customer info on file is optional. E.g. `EpJs.submitRtps(primaryApplicant)` See [RTPS Data Model](#RTPS-Data-Model)
+- If the prescreen ID is not present or is expired, the customer will be prompted to provide a prescreen ID through the modal. 
 
 Example of batch generated acceptance link that would be embedded in an email:
 https://kmsmep.com/credit-landing-page/?customerAcceptedOffer=true&clientName=kmsmep&prescreenId=12345&channel=1&subChannel=X 
