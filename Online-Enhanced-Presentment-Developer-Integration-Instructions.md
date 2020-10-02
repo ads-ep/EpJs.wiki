@@ -235,9 +235,16 @@ Batch prescreen uses the same application decision events as real time prescreen
 1. A batch prescreen acceptance URL needs to be determined by the Brand and configured with the batch system by ADS. 
 - This URL is where the customer will land after accepting their offer via email. 
 - This URL should also include information about the credit program in case the offer has expired. 
-
-2. When the predefined acceptance URL is loaded, the Brand should call `EpJs.submitRtps()`. Passing in the customer info on file is optional. E.g. `EpJs.submitRtps(primaryApplicant)` See [[RTPS Data Model](#RTPS-Data-Model)
+ 
+2. When the predefined acceptance URL is loaded, the Brand should call `EpJs.submitRtps()`. 
+- The prescreen ID and attribution data will automatically be pulled from the URL. 
+- Any information passed into the method directly will override values pulled from the query params
+- Passing in the customer info on file is optional. E.g. `EpJs.submitRtps(primaryApplicant)` See [RTPS Data Model](#RTPS-Data-Model)
 
 ### Batch prescreen via email (ADS hosted acceptance)
+With the ADS hosted solution, the customer is directed to an ADS hosted standalone acceptance page. After completion of the application, they are redirected to a predefined URL on the Brand's site with the callback ID included in the query params. Once this page is loaded, the Brand will exchange the callId on their backend for account number. 
 
 ### Batch prescreen via printed mail
+This is trigged with the same method and URL as [Batch prescreen via email](#Batch-prescreen-via-email-Brand-hosted-acceptance)
+
+Batch prescreen via printed mail typically takes advantage of a vanity URL and offer lookup service to reduce the overall length of the acceptance URL. 
