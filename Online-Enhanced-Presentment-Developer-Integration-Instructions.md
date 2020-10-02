@@ -225,3 +225,12 @@ export interface RTPSAddress{
   country: string;
 }
 ```
+
+## Batch Prescreen
+This section is relevant if you’re using batch prescreen through EP.
+
+### Batch prescreen via email (hosted acceptance)
+
+### Batch prescreen via email (ADS hosted acceptance)
+
+### Batch prescreen via printed mail
