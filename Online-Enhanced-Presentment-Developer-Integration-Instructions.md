@@ -241,6 +241,9 @@ Batch prescreen uses the same application decision events as real time prescreen
 - Any information passed into the method directly will override values pulled from the query params
 - Passing in the customer info on file is optional. E.g. `EpJs.submitRtps(primaryApplicant)` See [RTPS Data Model](#RTPS-Data-Model)
 
+Example of batch generated acceptance link that would be embedded in an email:
+https://kmsmep.com/credit-landing-page/?customerAcceptedOffer=true&clientName=kmsmep&prescreenId=12345&channel=1&subChannel=X 
+
 ### Batch prescreen via email (ADS hosted acceptance)
 With the ADS hosted solution, the customer is directed to an ADS hosted standalone acceptance page. After completion of the application, they are redirected to a predefined URL on the Brand's site with the callback ID included in the query params. Once this page is loaded, the Brand will exchange the callId on their backend for account number. 
 
