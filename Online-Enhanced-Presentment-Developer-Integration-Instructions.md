@@ -208,6 +208,8 @@ export interface RTPSPrimaryApplicant {
   productAmount?: string;
   sku?: string;
   correlationData?: string;
+  prescreenId?: string;
+  customerAcceptedOffer?: boolean;
 }
 
 export interface RTPSName{
