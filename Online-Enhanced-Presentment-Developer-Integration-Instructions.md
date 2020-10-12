@@ -62,7 +62,7 @@ Your account manager will provide you with specific instructions and placement I
 If you need help customizing styles, please reach out to the EP team for guidance.
 
 ## Application Decision Callback
-This section is relevant if you’ll be supporting the Apply & Buy capability. Through this method, you will receive the application decision. If approved, you’ll receive the Application ID that you can use at checkout to enable your customer to buy immediately after approval.
+This section is relevant if you’ll be supporting the Apply & Buy capability. Through this method, you will receive the application decision. If approved, you’ll receive the Call ID that you can use at checkout to enable your customer to buy immediately after approval.
 
 ## Handle Application Events
 
