@@ -189,14 +189,23 @@ EpJs.submitRtps(primaryApplicant);
 
 ```
 ### RTPS Mock Call
-Providing an optional mockOptions argument will allow you to test the various Real Time Prescreen flows.
+Providing an optional FetchRtpsMockOptions argument will allow you to test the various Real Time Prescreen flows.
 
 E.g. 
-```
-const mockOption = 'success';
+```ts
+type FetchRtpsMockOptions =
+| 'success'
+| 'noHit'
+| 'makeOffer'
+| 'ackknowledge'
+| 'existingAccount'
+| 'existingOffer'
+| 'newOffer'
+| 'error';
+
+const mockOption: FetchRtpsMockOptions = 'success';
 
 EpJs.submitRtps(primaryApplicant, mockOption);
-
 ```
 
 ### RTPS Data Model
