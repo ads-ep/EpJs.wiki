@@ -154,8 +154,8 @@ This section is relevant if you’re pre-screening through EP.
 Use the `submitRTPS` method from EpJs to submit a customer's information to the pre screen api. If approved, an
 overlay with their pre approval offer will automatically be displayed to the customer. If the customer is not approved or if they already have an account, the request will complete in the background, and the customer will not see an overlay.
 
-Example RTPS Request:
-### Step 1. 
+### Example RTPS Request:
+#### Step 1. 
 
 Create the customer info object
 ```ts
@@ -180,12 +180,22 @@ const primaryApplicant: RTPSPrimaryApplicant = {
 }
 ```
 
-### Step 2. 
+#### Step 2. 
 
 Start a Real Time Pre Screen Request. The results of this flow will be communicated through the event handler. Refer to the event documentation for a list of all of the supported event types.
 
 ```ts
 EpJs.submitRtps(primaryApplicant);
+
+```
+### RTPS Mock Call
+Providing an optional mockOptions argument will allow you to test the various Real Time Prescreen flows.
+
+E.g. 
+```
+const mockOption = 'success';
+
+EpJs.submitRtps(primaryApplicant, mockOption);
 
 ```
 
@@ -226,6 +236,16 @@ export interface RTPSAddress{
   zipCode: string;
   country: string;
 }
+
+export type FetchRtpsMockOptions =
+| 'success'
+| 'noHit'
+| 'makeOffer'
+| 'ackknowledge'
+| 'existingAccount'
+| 'existingOffer'
+| 'newOffer'
+| 'error';
 ```
 
 ## Batch Prescreen
