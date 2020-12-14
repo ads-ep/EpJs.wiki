@@ -57,7 +57,7 @@ Your account manager will provide you with specific instructions and placement I
 | data-amount           | false    | The amount of the product or cart in cents that the placement is associated with.  The value will be null when your account manager sets up your placements but you should populate it dynamically on your side if the placement is meant to be price specific. Anytime there is a data-amount-type value, this field should be populated as well. | string                                                 |
 | data-amount-type      | false    | The type of ‘amount’ that is being provided for price specific placements. The value will be provided by your account manager when they send your placement code snippets and you should not change it.                                                                                                                                            | cart product                                            |
 | data-loyalty-number      | false    | Loyalty number                                                                                                                                            | string                                            |
-
+| data-existing-cardholder      | false    | True / False if cardholder or not                                                                                                                                            | string                                            |
 
 ## Customizing placement styles
 If you need help customizing styles, please reach out to the EP team for guidance.
