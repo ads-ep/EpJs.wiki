@@ -93,4 +93,8 @@ EpJs.on('FMC:*', function(data){
 // Output:
 // FMC:VIEW_PAGE {pageName: "prescreen/offer"}
 });
+
+EpJs.on('EPJS:*', function(data){
+  console.log(this.event, data);
+});
 ```
