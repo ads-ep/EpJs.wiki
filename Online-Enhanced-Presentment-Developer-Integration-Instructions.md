@@ -11,6 +11,9 @@ To set up the JavaScript Library on your site, copy and paste the JavaScript con
 
   window.EpJs=window.EpJs||{snippetVersion:"1.0.2"},EpJs.init||(EpJs.on=function(){var s=["on"].concat(Array.prototype.slice.call(arguments));(EpJs.q=EpJs.q||[]).push(s)},EpJs.submitRTPS=function(){var s=["submitRTPS"].concat(Array.prototype.slice.call(arguments));(EpJs.q=EpJs.q||[]).push(s)},EpJs.generatePlacements=function(){});
 
+  EpJsConfig = {
+    env: 'STAGE', // STAGE | PROD defaults to PROD
+  }
 </script>
 
 <script
@@ -23,6 +26,19 @@ To set up the JavaScript Library on your site, copy and paste the JavaScript con
 You will need to replace "XXXXXXXX-XXXX-XXXX-XXXXXXXXXXXX" in the data-ep-js-key field with your key, provided to you by your account manager.
 
 The JavaScript configuration snippet should appear on every page of your site that will use the JavaScript Library, or in other words, everywhere a placement is added.
+
+## Staging and Production Environments
+By default EpJs will direct all API calls to Production. In order to make requests to our staging environment, you must set the `env` EpJs config variable. Place the following snippet anywhere before the EpJs Library is loaded to set that value (full example above):
+
+```html
+    <script>
+      EpJsConfig = {
+        env: 'STAGE', // STAGE | PROD
+      }
+    </script>
+```
+**If the above env value is not set, requests will be made to production by default.** Behind the scene, this env config value will set the prescreen API URL to our predefined staging endpoint. It will also send this value with all placement requests, so each placement in staging will use the corresponding environment for instant credit applications. This works similarly to how a different message may be rendered if a user is logged in or if an item is above a given price range. 
+
 
 ## Placements
 
@@ -150,6 +166,8 @@ applicationErrorResult = {
 
 ## Real-time Prescreen
 This section is relevant if you’re pre-screening through EP.
+
+### Configuring staging and production environments
 
 ### Submit Real Time Pre Screen Request
 Use the `submitRTPS` method from EpJs to submit a customer's information to the pre screen api. If approved, an
