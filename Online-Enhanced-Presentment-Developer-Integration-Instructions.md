@@ -167,7 +167,7 @@ applicationErrorResult = {
 ## Real-time Prescreen
 This section is relevant if you’re pre-screening through EP.
 
-### Configuring staging and production environments
+### [Configuring staging and production environments](#staging-and-production-environments)
 
 ### Submit Real Time Pre Screen Request
 Use the `submitRTPS` method from EpJs to submit a customer's information to the pre screen api. If approved, an
