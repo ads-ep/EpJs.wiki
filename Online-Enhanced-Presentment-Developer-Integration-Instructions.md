@@ -74,6 +74,7 @@ Your account manager will provide you with specific instructions and placement I
 | data-amount-type      | false    | The type of ‘amount’ that is being provided for price specific placements. The value will be provided by your account manager when they send your placement code snippets and you should not change it.                                                                                                                                            | cart product                                            |
 | data-loyalty-number      | false    | Loyalty number                                                                                                                                            | string                                            |
 | data-existing-cardholder      | false    | True / False if cardholder or not                                                                                                                                            | string                                            |
+| data-store-number             | false    | Store Number | number
 
 ## Customizing placement styles
 If you need help customizing styles, please reach out to the EP team for guidance.
