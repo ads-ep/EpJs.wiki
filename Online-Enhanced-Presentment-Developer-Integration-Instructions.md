@@ -225,7 +225,7 @@ type FetchRtpsMockOptions =
 
 const mockOption: FetchRtpsMockOptions = 'success';
 
-EpJs.submitRtps(primaryApplicant, mockOption);
+EpJs.submitRTPS(primaryApplicant, mockOption);
 ```
 
 ### RTPS Data Model
@@ -249,7 +249,6 @@ export interface RTPSPrimaryApplicant {
   correlationData?: string;
   prescreenId?: string;
   customerAcceptedOffer?: boolean;
-  storeNumber?: string;
 }
 
 export interface RTPSName{
@@ -279,7 +278,7 @@ export type FetchRtpsMockOptions =
 ```
 
 ## Batch Prescreen
-This section is relevant if you’re using batch prescreen through EP. Batch prescreen is triggered from the same method as real time prescreen. `EpJs.submitRtps()` Whether the customer enters the batch prescreen or realtime prescreen flow is determined by a combination of url query params, arguments pass into the method and validity of the prescreen ID. 
+This section is relevant if you’re using batch prescreen through EP. Batch prescreen is triggered from the same method as real time prescreen. `EpJs.submitRTPS()` Whether the customer enters the batch prescreen or realtime prescreen flow is determined by a combination of url query params, arguments pass into the method and validity of the prescreen ID. 
 
 Batch prescreen uses the same application decision events as real time prescreen and the Apply and Buy (Instant Credit) flow. 
 
@@ -288,10 +287,10 @@ Batch prescreen uses the same application decision events as real time prescreen
 - This URL is where the customer will land after accepting their offer via email. 
 - This URL should also include information about the credit program in case the offer has expired. 
  
-2. When the predefined acceptance URL is loaded, the Brand should call `EpJs.submitRtps()`. 
+2. When the predefined acceptance URL is loaded, the Brand should call `EpJs.submitRTPS()`. 
 - The prescreen ID and attribution data will automatically be pulled from the URL. 
 - Any information passed into the method directly will override values pulled from the query params
-- Passing in the customer info on file is optional. E.g. `EpJs.submitRtps(primaryApplicant)` See [RTPS Data Model](#RTPS-Data-Model)
+- Passing in the customer info on file is optional. E.g. `EpJs.submitRTPS(primaryApplicant)` See [RTPS Data Model](#RTPS-Data-Model)
 - If the prescreen ID is not present or is expired, the customer will be prompted to provide a prescreen ID through the modal. 
 
 Example of batch generated acceptance link that would be embedded in an email:
